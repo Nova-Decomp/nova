@@ -3,6 +3,8 @@ import { Modal } from "@/components/Modal";
 import { fetchCatalog, getMods } from "@/data/catalog";
 import { noop } from "@/lib/noop";
 import type { CatalogEntry, Game } from "@/types";
+import { BackgroundSettings } from "@/components/BackgroundSettings";
+import type { BackgroundApi } from "@/lib/background";
 
 type CloseProps = { onClose: () => void };
 
@@ -97,7 +99,7 @@ export function GuideDialog({ onClose }: CloseProps) {
   );
 }
 
-export function SettingsDialog({ onClose }: CloseProps) {
+export function SettingsDialog({ onClose, bg }: CloseProps & { bg: BackgroundApi }) {
   return (
     <Modal title="Settings" onClose={onClose}>
       <label className="field">
@@ -113,6 +115,8 @@ export function SettingsDialog({ onClose }: CloseProps) {
       <label className="field">
         <input type="checkbox" /> Close launcher when a game starts
       </label>
+
+      <BackgroundSettings bg={bg} />
     </Modal>
   );
 }
