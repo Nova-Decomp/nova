@@ -116,7 +116,7 @@ export function SettingsDialog({ onClose, bg }: CloseProps & { bg: BackgroundApi
         <input type="checkbox" /> Close launcher when a game starts
       </label>
 
-      <BackgroundSettings api={bg} />
+      <BackgroundSettings bg={bg} />
     </Modal>
   );
 }
