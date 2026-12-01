@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import "./App.css";
+import { BackgroundLayer } from "@/components/BackgroundLayer";
 import { ToolbarButton, ToolbarMenu } from "@/components/Toolbar";
 import { getGames } from "@/data/catalog";
 import {
@@ -29,6 +30,7 @@ import {
   GuideDialog,
   SettingsDialog,
 } from "@/dialogs/Dialogs";
+import { useBackground } from "@/lib/background";
 import { noop } from "@/lib/noop";
 import type { Game } from "@/types";
 
@@ -38,10 +40,12 @@ export default function App() {
   const [dialog, setDialog] = useState<DialogName>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [collapsed, setCollapsed] = useState<Set<string>>(new Set());
+  const bg = useBackground();
 
-  const installed = getGames().filter((g) => g.installed);
+  const installed = getGames().filter((g) => g.installed); // set installed:false in catalog.ts to see the welcome screen
   const selected = installed.find((g) => g.id === selectedId) ?? null;
 
+  // group installed games by original platform
   const byPlatform = installed.reduce<Record<string, Game[]>>((acc, g) => {
     (acc[g.platform] ??= []).push(g);
     return acc;
@@ -129,60 +133,65 @@ export default function App() {
       </header>
 
       <div className="middle">
-        <main className="games" onClick={() => setSelectedId(null)}>
-          {installed.length === 0 ? (
-            <div className="welcome">
-              Welcome!
-              <br />
-              Click "Download Decomps" to get started.
-            </div>
-          ) : (
-            <div className="groups">
-              {groups.map(([name, list]) => {
-                const isCollapsed = collapsed.has(name);
-                return (
-                  <section key={name} className="group">
-                    <button
-                      className="group-head"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        toggleGroup(name);
-                      }}
-                    >
-                      {isCollapsed ? (
-                        <ChevronRight size={14} />
-                      ) : (
-                        <ChevronDown size={14} />
+        <div className="games-wrap">
+          <BackgroundLayer settings={bg.settings} />
+          <main className="games" onClick={() => setSelectedId(null)}>
+            {installed.length === 0 ? (
+              <div className="welcome">
+                Welcome!
+                <br />
+                Click "Download Decomps" to get started.
+              </div>
+            ) : (
+              <div className="groups">
+                {groups.map(([name, list]) => {
+                  const isCollapsed = collapsed.has(name);
+                  return (
+                    <section key={name} className="group">
+                      <button
+                        className="group-head"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          toggleGroup(name);
+                        }}
+                      >
+                        {isCollapsed ? (
+                          <ChevronRight size={14} />
+                        ) : (
+                          <ChevronDown size={14} />
+                        )}
+                        <span>{name}</span>
+                        <span className="group-line" />
+                      </button>
+                      {!isCollapsed && (
+                        <div className="tiles">
+                          {list.map((g) => (
+                            <div
+                              key={g.id}
+                              className={
+                                "tile" + (g.id === selectedId ? " selected" : "")
+                              }
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                setSelectedId(g.id);
+                              }}
+                              onDoubleClick={noop}
+                            >
+                              <div className="tile-icon">
+                                {g.name.charAt(0)}
+                              </div>
+                              <div className="tile-name">{g.name}</div>
+                            </div>
+                          ))}
+                        </div>
                       )}
-                      <span>{name}</span>
-                      <span className="group-line" />
-                    </button>
-                    {!isCollapsed && (
-                      <div className="tiles">
-                        {list.map((g) => (
-                          <div
-                            key={g.id}
-                            className={
-                              "tile" + (g.id === selectedId ? " selected" : "")
-                            }
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              setSelectedId(g.id);
-                            }}
-                            onDoubleClick={noop}
-                          >
-                            <div className="tile-icon">{g.name.charAt(0)}</div>
-                            <div className="tile-name">{g.name}</div>
-                          </div>
-                        ))}
-                      </div>
-                    )}
-                  </section>
-                );
-              })}
-            </div>
-          )}
-        </main>
+                    </section>
+                  );
+                })}
+              </div>
+            )}
+          </main>
+        </div>
 
         <aside className="side">
           <div className="side-art">
@@ -207,6 +216,7 @@ export default function App() {
           </div>
         </aside>
       </div>
+
       <div className="newsbar">
         <span className="news-left">
           <Newspaper size={14} /> Decomp Launcher 0.1.0: early development
@@ -223,10 +233,13 @@ export default function App() {
       )}
       {dialog === "guide" && <GuideDialog onClose={() => setDialog(null)} />}
       {dialog === "settings" && (
-        <SettingsDialog onClose={() => setDialog(null)} />
+        <SettingsDialog onClose={() => setDialog(null)} bg={bg} />
       )}
       {dialog === "edit" && selected && (
         <EditDialog game={selected} onClose={() => setDialog(null)} />
+      )}
+      {dialog === "settings" && (
+        <SettingsDialog onClose={() => setDialog(null)} bg={bg} />
       )}
     </div>
   );
