@@ -22,7 +22,7 @@ const STORAGE_KEY = "decomp-launcher.background";
 
 function load(): BackgroundSettings {
   try {
-    const stored = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT_BACKGROUND;
     return {
       ...DEFAULT_BACKGROUND,
@@ -87,7 +87,7 @@ export function useBackground() {
     setAdjust: (key: AdjustKey, value: number) =>
       commit({ ...settings, [key]: value }),
     setImageFromFile: async (file: File) => {
-      const image = await imagetoDataUrl(file);
+      const image = await imagetoDataUrl(file, 1920);
       commit({ ...settings, image });
     },
     resetAdjustments: () =>

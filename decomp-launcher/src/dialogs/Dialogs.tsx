@@ -4,7 +4,7 @@ import { fetchCatalog, getMods } from "@/data/catalog";
 import { noop } from "@/lib/noop";
 import type { CatalogEntry, Game } from "@/types";
 import { BackgroundSettings } from "@/components/BackgroundSettings";
-import { BackgroundApi } from "@/lib/background";
+import type { BackgroundApi } from "@/lib/background";
 
 type CloseProps = { onClose: () => void };
 
@@ -116,7 +116,7 @@ export function SettingsDialog({ onClose, bg }: CloseProps & { bg: BackgroundApi
         <input type="checkbox" /> Close launcher when a game starts
       </label>
 
-      <BackgroundSettings bg={bg} />
+      <BackgroundSettings api={bg} />
     </Modal>
   );
 }

@@ -11,12 +11,12 @@ const SLIDERS: { key: AdjustKey, label: string, min: number, max: number, unit: 
 export function BackgroundSettings({ api }: { api: BackgroundApi }) {
     const fileInput = useRef<HTMLInputElement>(null);
     const [loadError, setLoadError] = useState<string | null>(null);
-    const { settings } = bg;
+    const { settings } = api;
 
     const pick = async (file: File | undefined) => {
         if (!file) return;
         try {
-            await bg.setImageFromFile(file);
+            await api.setImageFromFile(file);
             setLoadError(null);
         } catch (e) {
             setLoadError(e instanceof Error ? e.message : "Could not load image, try again later.");
@@ -40,7 +40,7 @@ export function BackgroundSettings({ api }: { api: BackgroundApi }) {
 
             <div className="row">
                 <button onClick={() => fileInput.current?.click()}>Choose Image...</button>
-                <button onClick={bg.removeImage} disabled={!settings.image}>Remove Image</button>
+                <button onClick={api.removeImage} disabled={!settings.image}>Remove Image</button>
                 <input
                     type="file"
                     accept="image/*"
@@ -61,17 +61,17 @@ export function BackgroundSettings({ api }: { api: BackgroundApi }) {
                         max={s.max} 
                         value={settings[s.key]}
                         disabled={!settings.image}
-                        onChange={(e) => bg.setAdjust(s.key, Number(e.target.value))}
+                        onChange={(e) => api.setAdjust(s.key, Number(e.target.value))}
                         />
                         <span className="sliderVal">{settings[s.key]}{s.unit}</span>
                     </label>
             ))}
 
             <div className="row">
-                <button onClick={bg.resetAdjustments} disabled={!settings.image}>Reset Adjustments</button>
+                <button onClick={api.resetAdjustments} disabled={!settings.image}>Reset Adjustments</button>
             </div>
 
-            {(loadError ?? bg.error) && <p className="error">{loadError ?? bg.error}</p>}
+            {(loadError ?? api.error) && <p className="error">{loadError ?? api.error}</p>}
         </section>  
     );
 }
