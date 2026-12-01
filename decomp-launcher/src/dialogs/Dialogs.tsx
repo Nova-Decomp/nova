@@ -3,6 +3,8 @@ import { Modal } from "@/components/Modal";
 import { fetchCatalog, getMods } from "@/data/catalog";
 import { noop } from "@/lib/noop";
 import type { CatalogEntry, Game } from "@/types";
+import { BackgroundSettings } from "@/components/BackgroundSettings";
+import { BackgroundApi } from "@/lib/background";
 
 type CloseProps = { onClose: () => void };
 
