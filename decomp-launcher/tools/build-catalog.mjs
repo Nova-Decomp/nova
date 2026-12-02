@@ -48,6 +48,8 @@ console.log("build-catalog v2 (with repos map)");
 
 const seeds = await readJson("tools/seeds.json", []); // ["owner/repo", ...] you add by hand
 const overrides = await readJson("tools/overrides.json", {}); // hand-written details per repo
+// ["owner/repo", ...] that match the topics but are not games (emulators, decompilers, other launchers)
+const excludes = new Set((await readJson("tools/excludes.json", [])).map((n) => n.toLowerCase()));
 
 // 1. collect candidate repos
 const repos = new Map();
@@ -64,6 +66,7 @@ for (const name of seeds) {
   const r = await gh(`/repos/${name}`);
   if (r) repos.set(r.full_name.toLowerCase(), r);
 }
+for (const name of excludes) repos.delete(name);
 console.log(`Found ${repos.size} candidate repositories`);
 
 // 2. keep only repos with a downloadable build

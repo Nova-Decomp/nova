@@ -73,38 +73,6 @@
       "reviewed": false
     },
     {
-      "id": "wheremyfoodat--panda3ds",
-      "name": "Panda3DS",
-      "repo": "wheremyfoodat/Panda3DS",
-      "description": "HLE 3DS emulator",
-      "stars": 1416,
-      "latestTag": "v0.9",
-      "prerelease": false,
-      "publishedAt": "2024-12-25T13:32:34Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "vector35--binaryninja-api",
-      "name": "binaryninja-api",
-      "repo": "Vector35/binaryninja-api",
-      "description": "Public API, examples, documentation and issues for Binary Ninja",
-      "stars": 1332,
-      "latestTag": "stable/6.0.10905",
-      "prerelease": false,
-      "publishedAt": "2026-10-20T20:14:35Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "arcanite24--pinyon-shift",
       "name": "pinyon-shift",
       "repo": "arcanite24/pinyon-shift",
@@ -114,22 +82,6 @@
       "prerelease": false,
       "publishedAt": "2026-10-28T01:23:07Z",
       "platforms": [
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "noelo-lab--kuna",
-      "name": "kuna",
-      "repo": "Noelo-Lab/kuna",
-      "description": "An agent-first decompiler designed to be refined by other agents. Kuna is written in Rust and was originally ported from Ghidra.",
-      "stars": 785,
-      "latestTag": "v1.989",
-      "prerelease": false,
-      "publishedAt": "2026-11-02T15:01:06Z",
-      "platforms": [
-        "windows",
         "linux",
         "macos"
       ],
@@ -163,22 +115,6 @@
       "platforms": [
         "windows",
         "linux"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "encounter--objdiff",
-      "name": "objdiff",
-      "repo": "encounter/objdiff",
-      "description": "A local diffing tool for decompilation projects",
-      "stars": 617,
-      "latestTag": "v3.8.3",
-      "prerelease": false,
-      "publishedAt": "2026-10-19T20:29:18Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
       ],
       "reviewed": false
     },
@@ -274,38 +210,6 @@
       "reviewed": false
     },
     {
-      "id": "ejfkdev--ddc",
-      "name": "ddc",
-      "repo": "ejfkdev/ddc",
-      "description": "Android DEX → Java decompiler in Rust — quality-first: javac-verified output, exact semantic-preserving simplification (cure), full apps in seconds, queries in milliseconds.",
-      "stars": 427,
-      "latestTag": "v0.1.35",
-      "prerelease": false,
-      "publishedAt": "2026-11-02T07:52:05Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "codemerx--codemerxdecompile",
-      "name": "CodemerxDecompile",
-      "repo": "codemerx/CodemerxDecompile",
-      "description": "The first standalone .NET decompiler for Mac, Linux and Windows",
-      "stars": 401,
-      "latestTag": "1.5.0",
-      "prerelease": false,
-      "publishedAt": "2024-11-18T16:41:25Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "fh1-reimagined--forzahorizon1-reimagined",
       "name": "ForzaHorizon1-ReImagined",
       "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
@@ -367,22 +271,6 @@
       "reviewed": false
     },
     {
-      "id": "encounter--decomp-toolkit",
-      "name": "decomp-toolkit",
-      "repo": "encounter/decomp-toolkit",
-      "description": "A GameCube & Wii decompilation toolkit",
-      "stars": 324,
-      "latestTag": "v1.8.4",
-      "prerelease": false,
-      "publishedAt": "2026-09-09T07:00:03Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "ryderclanky--botw-native",
       "name": "BotW-Native",
       "repo": "ryderclanky/BotW-Native",
@@ -422,22 +310,6 @@
       "publishedAt": "2026-10-27T06:20:34Z",
       "platforms": [
         "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "nbauma109--jd-gui-duo",
-      "name": "jd-gui-duo",
-      "repo": "nbauma109/jd-gui-duo",
-      "description": "A multi-decompiler standalone desktop GUI supporting JD-Core V0 & V1, CFR, Procyon, Fernflower, Vineflower & Jadx",
-      "stars": 267,
-      "latestTag": "2.0.116",
-      "prerelease": false,
-      "publishedAt": "2026-10-26T07:39:43Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
       ],
       "reviewed": false
     },
@@ -894,22 +766,6 @@
       "reviewed": false
     },
     {
-      "id": "mg1937--rust_asc",
-      "name": "rust_ASC",
-      "repo": "MG1937/rust_ASC",
-      "description": "Rust ASC is a super FAST and lightweight Android decompiler designed for Agents/Mobile Researchers.",
-      "stars": 121,
-      "latestTag": "v0.1.2-post1",
-      "prerelease": false,
-      "publishedAt": "2026-10-28T07:13:56Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "iexplosiverage--dbz-burst-limit-recompiled",
       "name": "DBZ-Burst-Limit-Recompiled",
       "repo": "iExplosiveRage/DBZ-Burst-Limit-Recompiled",
@@ -1218,20 +1074,6 @@
       "reviewed": false
     },
     {
-      "id": "lifting-bits--patchestry",
-      "name": "patchestry",
-      "repo": "lifting-bits/patchestry",
-      "description": "Patchestry is a binary patching framework built with MLIR and Ghidra.",
-      "stars": 89,
-      "latestTag": "4acddb4-175",
-      "prerelease": true,
-      "publishedAt": "2026-06-12T14:24:21Z",
-      "platforms": [
-        "linux"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "saulob--ssf2t-hd-remix-recompiled",
       "name": "ssf2t-hd-remix-recompiled",
       "repo": "saulob/ssf2t-hd-remix-recompiled",
@@ -1301,20 +1143,6 @@
       "latestTag": "v0.2.1",
       "prerelease": false,
       "publishedAt": "2026-11-01T20:28:12Z",
-      "platforms": [
-        "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "cor3duo--kirikae",
-      "name": "kirikae",
-      "repo": "Cor3Duo/kirikae",
-      "description": "Static recompiler that turns Nintendo Switch executables into native PC programs, written in Rust.",
-      "stars": 83,
-      "latestTag": "v0.1.2",
-      "prerelease": false,
-      "publishedAt": "2026-10-24T23:09:34Z",
       "platforms": [
         "windows"
       ],
@@ -1408,22 +1236,6 @@
       "publishedAt": "2026-10-31T12:08:59Z",
       "platforms": [
         "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "sp00nznet--recomp-launcher",
-      "name": "recomp-launcher",
-      "repo": "sp00nznet/recomp-launcher",
-      "description": "The installer for a sp00nznet recomp: here's my game, Build, here's my recomp. One per game, built from its launcher.json; Windows, Linux, macOS.",
-      "stars": 73,
-      "latestTag": "v0.6.0",
-      "prerelease": false,
-      "publishedAt": "2026-10-30T22:39:19Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
       ],
       "reviewed": false
     },
@@ -1668,22 +1480,6 @@
       "reviewed": false
     },
     {
-      "id": "ethteck--coddog",
-      "name": "coddog",
-      "repo": "ethteck/coddog",
-      "description": "Identify duplicate functions and portions of functions among one or more binaries",
-      "stars": 51,
-      "latestTag": "0.6.3",
-      "prerelease": false,
-      "publishedAt": "2026-03-28T00:07:24Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "n0madic--soulcalibur2hd-recomp",
       "name": "Soulcalibur2HD-recomp",
       "repo": "n0madic/Soulcalibur2HD-recomp",
@@ -1710,22 +1506,6 @@
       "publishedAt": "2026-10-23T18:22:55Z",
       "platforms": [
         "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "tanookistudios--decomp-buddy",
-      "name": "decomp-buddy",
-      "repo": "TanookiStudios/decomp-buddy",
-      "description": "Decomp Buddy: set up fan-made PC ports and decomps of your games from your own game files. Free, GPL-3.0. Downloads: https://decompbuddy.com",
-      "stars": 50,
-      "latestTag": "v0.32.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-02T13:06:01Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
       ],
       "reviewed": false
     },
@@ -1817,21 +1597,6 @@
         "windows",
         "linux",
         "macos"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "fearkov--zakuro",
-      "name": "zakuro",
-      "repo": "fearkov/zakuro",
-      "description": "A Nintendo 3DS emulator in Rust, using AOT recompilation",
-      "stars": 45,
-      "latestTag": "v0.2.31",
-      "prerelease": false,
-      "publishedAt": "2026-10-31T22:34:48Z",
-      "platforms": [
-        "windows",
-        "linux"
       ],
       "reviewed": false
     },
@@ -2329,22 +2094,6 @@
       "reviewed": false
     },
     {
-      "id": "haydntrigg--delink",
-      "name": "delink",
-      "repo": "HaydnTrigg/delink",
-      "description": "A splitting tool for decompilation projects",
-      "stars": 26,
-      "latestTag": "v0.18.0",
-      "prerelease": true,
-      "publishedAt": "2026-10-16T08:41:31Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "tmcleroy--vampire-savior-recomp",
       "name": "vampire-savior-recomp",
       "repo": "tmcleroy/vampire-savior-recomp",
@@ -2646,20 +2395,6 @@
       "latestTag": "v0.2.0",
       "prerelease": true,
       "publishedAt": "2026-10-14T02:32:43Z",
-      "platforms": [
-        "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "jessetbh--akilauncher",
-      "name": "AkiLauncher",
-      "repo": "jessetbh/AkiLauncher",
-      "description": "Native Windows hub for the AKI-engine N64 wrestling recompilations - downloads and launches the ports. No game assets included.",
-      "stars": 21,
-      "latestTag": "v0.1.4",
-      "prerelease": false,
-      "publishedAt": "2026-10-14T02:33:31Z",
       "platforms": [
         "windows"
       ],
@@ -3061,20 +2796,6 @@
       "reviewed": false
     },
     {
-      "id": "intermission88--sedotdeck",
-      "name": "SedotDeck",
-      "repo": "intermission88/SedotDeck",
-      "description": "Obtainium for Steam Deck: keep recomps, PC ports and emulators updated and in your Steam library",
-      "stars": 15,
-      "latestTag": "v0.0.3-alpha",
-      "prerelease": false,
-      "publishedAt": "2026-10-27T17:23:29Z",
-      "platforms": [
-        "linux"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "mrfox-1--goldeneye-recomp-watch-music-fix",
       "name": "GoldenEye-Recomp-Watch-Music-Fix",
       "repo": "mrfox-1/GoldenEye-Recomp-Watch-Music-Fix",
@@ -3125,20 +2846,6 @@
       "latestTag": "v0.1.0",
       "prerelease": false,
       "publishedAt": "2026-10-21T01:03:10Z",
-      "platforms": [
-        "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "jstar269--nakagawa-recomp",
-      "name": "Nakagawa-Recomp",
-      "repo": "Jstar269/Nakagawa-Recomp",
-      "description": "Play PSP games you own as native Windows programs. A static recompiler: add your own disc, build, play. No game data included.",
-      "stars": 14,
-      "latestTag": "v0.0.1",
-      "prerelease": true,
-      "publishedAt": "2026-10-28T03:35:44Z",
       "platforms": [
         "windows"
       ],
@@ -3314,22 +3021,6 @@
       "publishedAt": "2026-11-02T02:18:41Z",
       "platforms": [
         "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "boburning--portcove",
-      "name": "portcove",
-      "repo": "boburning/portcove",
-      "description": "Local-first manager for decompilations, recompilations, and native PC ports.",
-      "stars": 12,
-      "latestTag": "v0.1.0-alpha.2",
-      "prerelease": true,
-      "publishedAt": "2026-09-08T16:48:17Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
       ],
       "reviewed": false
     },
@@ -3653,20 +3344,6 @@
       "reviewed": false
     },
     {
-      "id": "mstan--cdirecomp",
-      "name": "cdirecomp",
-      "repo": "mstan/cdirecomp",
-      "description": "Philips CD-i game static recompiler ecosystem · Part of the R.A.I.D. community",
-      "stars": 8,
-      "latestTag": "v0.0.3",
-      "prerelease": true,
-      "publishedAt": "2026-11-01T18:23:46Z",
-      "platforms": [
-        "windows"
-      ],
-      "reviewed": false
-    },
-    {
       "id": "mauriciosuporte--superbomberman5snesrecomp",
       "name": "SuperBomberman5SNESRecomp",
       "repo": "MauricioSuporte/SuperBomberman5SNESRecomp",
@@ -3778,22 +3455,6 @@
       "publishedAt": "2026-10-21T18:52:41Z",
       "platforms": [
         "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "burg-media--gb2swf",
-      "name": "gb2swf",
-      "repo": "Burg-Media/gb2swf",
-      "description": "Convert Game Boy and Game Boy Color ROMs into Flash (SWF) files with an offline HTML player. Static recompiler, plays in Ruffle.",
-      "stars": 7,
-      "latestTag": "v1.0.0",
-      "prerelease": false,
-      "publishedAt": "2026-10-13T20:48:07Z",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
       ],
       "reviewed": false
     },
@@ -4130,20 +3791,6 @@
       "publishedAt": "2026-08-27T04:05:17Z",
       "platforms": [
         "windows"
-      ],
-      "reviewed": false
-    },
-    {
-      "id": "manjarqo--ps4-native-mac",
-      "name": "ps4-native-mac",
-      "repo": "manjarqo/ps4-native-mac",
-      "description": "AOT recompiler of PS4 games to native arm64 macOS apps (Apple Silicon), with an HLE runtime and a Metal GNM renderer",
-      "stars": 5,
-      "latestTag": "v0.5.0",
-      "prerelease": false,
-      "publishedAt": "2026-11-01T15:27:03Z",
-      "platforms": [
-        "macos"
       ],
       "reviewed": false
     },
