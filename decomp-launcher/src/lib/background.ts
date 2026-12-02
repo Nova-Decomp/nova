@@ -55,7 +55,7 @@ export function imagetoDataUrl(file: File, maxSize: 1920): Promise<string> {
         return;
       }
       ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      resolve(canvas.toDataURL("image/jpeg, 0.85"));
+      resolve(canvas.toDataURL("image/jpeg", 0.85));
     };
     img.onerror = () => {
       URL.revokeObjectURL(url);
