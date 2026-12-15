@@ -1,7 +1,7 @@
 {
   "Revivedx/SavageWindRecomp": {
     "name": "Breath of the Wild: Savage Wind",
-    "game-platform": "Nintendo Switch",
+    "gamePlatform": "Nintendo Switch",
     "setup": {
       "type": "extract-tool",
       "requires": "Your own BotW game data, version 1.8.2, dumped from your Switch",

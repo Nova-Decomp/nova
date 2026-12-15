@@ -238,9 +238,6 @@ export default function App() {
       {dialog === "edit" && selected && (
         <EditDialog game={selected} onClose={() => setDialog(null)} />
       )}
-      {dialog === "settings" && (
-        <SettingsDialog onClose={() => setDialog(null)} bg={bg} />
-      )}
     </div>
   );
 }

@@ -39,7 +39,7 @@ export function bgFilter(s: BackgroundSettings): string {
 }
 
 /** shrinks the image and returns a data url small enough to be stored in localStorage */
-export function imagetoDataUrl(file: File, maxSize: 1920): Promise<string> {
+export function imagetoDataUrl(file: File, maxSize = 1920): Promise<string> {
   return new Promise((resolve, reject) => {
     const url = URL.createObjectURL(file);
     const img = new Image();
@@ -55,7 +55,7 @@ export function imagetoDataUrl(file: File, maxSize: 1920): Promise<string> {
         return;
       }
       ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      resolve(canvas.toDataURL("image/jpeg, 0.85"));
+      resolve(canvas.toDataURL("image/jpeg", 0.85));
     };
     img.onerror = () => {
       URL.revokeObjectURL(url);
