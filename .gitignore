@@ -1,0 +1,5 @@
+@"
+.env
+.env.*
+*.local
+"@ | Set-Content -Encoding utf8 .gitignore
