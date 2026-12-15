@@ -1,5 +1,4 @@
-@"
-name: CI
+﻿name: CI
 
 on:
   pull_request:
@@ -27,4 +26,3 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm run build
-"@ | Set-Content -Encoding utf8 .github\workflows\ci.yml
